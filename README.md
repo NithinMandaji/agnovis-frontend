@@ -4,6 +4,9 @@ AgnoVis AI is an AI-powered smart agriculture platform designed to help farmers 
 
 This repository contains the **frontend application** of AgnoVis AI, developed using React.
 
+![Uploading image.png…]()
+
+
 ## 🎯 Problem Statement
 
 **SIH26131 – Crop Disease/Pest Early Detection and Management**
